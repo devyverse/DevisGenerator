@@ -1,0 +1,127 @@
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 40px;
+  color: #333;
+}
+
+#layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+form {
+  flex: 1;
+  min-width: 320px;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+form h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #007bff;
+}
+
+label {
+  display: block;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"] {
+  background: #007bff;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+#exportPDF {
+  background: #28a745;
+  color: white;
+}
+
+#exportPDF:hover {
+  background: #218838;
+}
+
+#previewPanel {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+#previewContainer,
+#pdfPreviewContainer {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+#previewContainer p,
+#pdfPreviewContainer p {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+#previewContainer img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 5px;
+  background: #fefefe;
+}
+
+#pdfPreview {
+  width: 100%;
+  height: 500px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#resultat {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #e9ffe9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}

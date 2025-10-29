@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Générateur de Devis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="layout">
+    <form id="devisForm">
+      <h1>Générateur de Devis</h1>
+
+      <label>Logo de l'entreprise :
+        <input type="file" id="logoInput" accept="image/*" />
+      </label>
+
+      <label>Signature :
+        <input type="file" id="signatureInput" accept="image/*" />
+      </label>
+
+      <label>Nom de l'entreprise :
+        <input type="text" id="entreprise" />
+      </label>
+
+      <label>Client :
+        <input type="text" id="client" />
+      </label>
+
+      <label>Description :
+        <input type="text" id="description" />
+      </label>
+
+      <label>Montant HT (€) :
+        <input type="number" id="montant" />
+      </label>
+
+      <label>TVA (%) :
+        <input type="number" id="tva" value="20" />
+      </label>
+
+      <button type="submit">Générer le devis</button>
+      <button type="button" id="exportPDF">Exporter en PDF</button>
+    </form>
+
+    <div id="previewPanel">
+      <div id="previewContainer">
+        <div>
+          <p>Aperçu du logo :</p>
+          <img id="logoPreview" src="" alt="Logo" />
+        </div>
+        <div>
+          <p>Aperçu de la signature :</p>
+          <img id="signaturePreview" src="" alt="Signature" />
+        </div>
+      </div>
+
+      <div id="pdfPreviewContainer">
+        <p>Aperçu du PDF :</p>
+        <iframe id="pdfPreview" title="Aperçu du devis PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="resultat"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

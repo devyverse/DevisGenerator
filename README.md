@@ -1,2 +1,0 @@
-# DevisGenerator
-DEVIS GENERATOR
