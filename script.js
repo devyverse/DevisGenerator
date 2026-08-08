@@ -75,7 +75,7 @@ document.getElementById("exportPDF").addEventListener("click", function () {
       doc.setFont("Helvetica");
       doc.setFontSize(18);
       doc.setTextColor(0, 123, 255);
-      doc.text("DEVIS nº01234", 20, 20);
+      doc.text("DEVIS nº__", 20, 20);
 
       doc.setFontSize(12);
       doc.setTextColor(0);
@@ -97,7 +97,7 @@ document.getElementById("exportPDF").addEventListener("click", function () {
           [description || "Service personnalisé", "1", `${montant.toFixed(2)} €`]
         ],
         theme: "grid",
-        styles: { fontSize: 11 },
+        styles: { fontSize: 12 },
         headStyles: { fillColor: [0, 123, 255] }
       });
 
